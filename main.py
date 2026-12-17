@@ -1,4 +1,4 @@
-"""Cold email formula for any product, first draft after team review.
+"""Cold email formula for any product, revised after team review.
 
 Copy-paste ready: three subject variants, a personalised opener
 with clear placeholders, one call to action, and a follow-up.
