@@ -16,6 +16,7 @@ RULES: one ask per email, under 75 words, personalise line one, never fake a rep
 
 
 def main() -> None:
+    assert FORMULA.count("{{") == FORMULA.count("}}"), "placeholders must balance"
     assert len(FORMULA) <= 1000, len(FORMULA)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
